@@ -1,0 +1,6 @@
+#hero-art{position:relative;width:min(65vw,1000px);aspect-ratio:1000/574;margin:3vw auto 1.6vw;isolation:isolate}
+#hero-art img{display:block;width:100%;height:100%;mask-image:linear-gradient(transparent,#000 4% 97%,transparent);pointer-events:none}
+#hero-art canvas{position:absolute;left:37.7%;top:4.2%;width:33.4%;aspect-ratio:1;background:#030202;border-radius:50%;visibility:hidden}
+#hero-art.changed canvas{visibility:visible}
+@media(prefers-reduced-motion:no-preference){#hero-art{animation:drift 7s ease-in-out infinite alternate}@keyframes drift{from{transform:translateY(-1%)}to{transform:translateY(1%)}}}
+@media(max-width:700px){#hero-art{width:92vw;max-width:100%;margin:12vw auto 7vw}}

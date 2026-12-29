@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Studiohand — an open-source Windows app for creative automation by Dolesh Sao.">
+  <meta name="theme-color" content="#070605">
+  <title>Studiohand — Dolesh Sao</title>
+  <link rel="stylesheet" href="waterdrops.css">
+  <script src="waterdrops.js" defer></script>
+<link rel="stylesheet" href="studiohand.css">
+
+<link rel="stylesheet" href="network.css">
+<script defer src="network.js"></script>
+  <!-- seo:start -->
+  <link rel="canonical" href="https://portfolio.dolesh.store/studiohand.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Dolesh Sao">
+  <meta property="og:url" content="https://portfolio.dolesh.store/studiohand.html">
+  <meta property="og:title" content="Studiohand — Dolesh Sao">
+  <meta property="og:description" content="Studiohand — an open-source Windows app for creative automation by Dolesh Sao.">
+  <meta property="og:image" content="https://portfolio.dolesh.store/assets/share-studiohand.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Studiohand — Dolesh Sao">
+  <meta name="twitter:description" content="Studiohand — an open-source Windows app for creative automation by Dolesh Sao.">
+  <meta name="twitter:image" content="https://portfolio.dolesh.store/assets/share-studiohand.jpg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CreativeWork",
+    "name": "Studiohand — Dolesh Sao",
+    "description": "Studiohand — an open-source Windows app for creative automation by Dolesh Sao.",
+    "url": "https://portfolio.dolesh.store/studiohand.html",
+    "image": "https://portfolio.dolesh.store/assets/share-studiohand.jpg",
+    "author": {
+      "@type": "Person",
+      "@id": "https://portfolio.dolesh.store/#person",
+      "name": "Dolesh Sao",
+      "jobTitle": "3D & Technical Artist",
+      "url": "https://portfolio.dolesh.store/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Mumbai",
+        "addressCountry": "India"
+      }
+    }
+  }
+  </script>
+  <!-- seo:end -->
+<style>:where(img[width][height]){height:auto}</style>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+</head>
+<body data-project="studiohand" id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="site-nav container" aria-label="Primary">
+      <a class="brand-link" href="index.html">Dolesh Sao</a>
+      <ul class="nav-links">
+        <li><a href="index.html#work">Work</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#contact">Contact <span aria-hidden="true" style="color:var(--gold)">↗</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero container"  aria-labelledby="heroTitle">
+      <div class="hero-meta">
+        <a class="back-link" href="index.html#work">
+          <span aria-hidden="true">&larr;</span>
+          <span>All work</span>
+        </a>
+        <p class="hero-role">Pipeline development &nbsp; / &nbsp; Open source</p>
+      </div>
+
+      <h1 class="hero-title" id="heroTitle">Studiohand</h1>
+
+      <button class="sh-cover" data-lightbox-index="0" aria-label="Expand Studiohand artwork"><img fetchpriority="high" src="assets/studiohand.webp" alt="Golden mechanical hand reaching toward a glowing glass cube" width="1774" height="887"></button>
+</section><div class="container"><div class="sh-main" aria-label="Studiohand project details">
+  
+<section class="sh-section">
+ <div class="sh-split">
+  <div><p class="sh-eyebrow">01 / The project</p><h2 class="sh-heading">One conversation.<br>Your entire studio.</h2></div>
+  <div><p class="sh-copy">I built Studiohand so an artist could ask an AI agent to pick up files from a teammate’s PC, work on them in another application and deliver the result to the right folder.</p></div>
+</div>
+ <div class="deployment"><strong>8 PCs</strong><p class="sh-copy">My team used the original internal tool across eight computers for editing, commercials, animation, 3D modeling and CAD. I later packaged it as an open-source Windows app.</p></div>
+</section>
+<section class="sh-section">
+ <div class="sh-split">
+  <div><p class="sh-eyebrow">02 / Across the studio</p><h2 class="sh-heading">Follow the files.</h2></div>
+  <div><p class="sh-copy">Choose an agent and follow the gold connections. This example shows how a CAD file moves from a teammate’s computer through Blender to my folder.</p></div>
+</div>
+ <div id="nx-network" class="nx-net" role="region" aria-label="Studiohand workflow network">
+  <div class="nx-net-top">
+    <span class="nx-kicker">Workflow 01 / 02</span>
+    <span class="nx-tag">Illustrative network</span>
+  </div>
+
+  <blockquote class="nx-quote">
+    &ldquo;Grab the CAD files from my teammate, fix the shading in Blender in the background and save them in my folder.&rdquo;
+  </blockquote>
+
+  <div class="nx-net-bar">
+    <div class="nx-steps" role="group" aria-label="Workflow steps">
+      <button type="button" class="nx-btn nx-net-step" data-step="0" aria-pressed="true">Get files</button>
+      <button type="button" class="nx-btn nx-net-step" data-step="1" aria-pressed="false">Clean up shading</button>
+      <button type="button" class="nx-btn nx-net-step" data-step="2" aria-pressed="false">Save to folder</button>
+    </div>
+    <div class="nx-controls" role="group" aria-label="Playback controls">
+      <button type="button" class="nx-btn nx-btn-ghost" data-nx-toggle aria-pressed="false">Pause</button>
+      <button type="button" class="nx-btn nx-btn-ghost" data-nx-replay>Replay</button>
+    </div>
+  </div>
+
+  <div class="nx-stage">
+    <svg class="nx-svg" aria-hidden="true" focusable="false">
+      <g class="nx-edges-base"></g>
+      <g class="nx-edges-active"></g>
+      <g class="nx-particles"></g>
+    </svg>
+
+    <div class="nx-agents" role="group" aria-label="Select an agent">
+      <button type="button" class="nx-agent" data-agent="ChatGPT" aria-pressed="false">
+        <span class="nx-agent-dot" aria-hidden="true"></span>ChatGPT
+      </button>
+      <button type="button" class="nx-agent" data-agent="Claude" aria-pressed="true">
+        <span class="nx-agent-dot" aria-hidden="true"></span>Claude
+      </button>
+      <button type="button" class="nx-agent" data-agent="Gemini" aria-pressed="false">
+        <span class="nx-agent-dot" aria-hidden="true"></span>Gemini
+      </button>
+      <button type="button" class="nx-agent" data-agent="Any agent" aria-pressed="false">
+        <span class="nx-agent-dot" aria-hidden="true"></span>Any agent
+      </button>
+    </div>
+
+    <div class="nx-hub-row">
+      <div class="nx-hub" aria-label="Studiohand central hub">
+        <svg class="nx-hub-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v4M12 18v4M2 12h4M18 12h4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M19.1 4.9l-2.8 2.8M7.7 16.3l-2.8 2.8"></path>
+        </svg>
+        <span class="nx-hub-name">Studiohand</span>
+        <span class="nx-hub-sub">Hub</span>
+      </div>
+    </div>
+
+    <div class="nx-pcs" role="group" aria-label="Network workstations">
+      <div class="nx-pc" data-pc="1">
+        <svg class="nx-mon" viewBox="0 0 28 22" aria-hidden="true" focusable="false"><rect x="2" y="2" width="24" height="14" rx="2"></rect><path d="M14 16v4M9 20h10"></path></svg>
+        <span class="nx-pc-id">PC 01</span>
+        <span class="nx-pc-role">Idle</span>
+      </div>
+      <button type="button" class="nx-pc nx-pc-route" data-pc="2" data-step="0" aria-pressed="true" aria-label="PC 02 CAD files, inspect Get files step">
+        <svg class="nx-mon" viewBox="0 0 28 22" aria-hidden="true" focusable="false"><rect x="2" y="2" width="24" height="14" rx="2"></rect><path d="M14 16v4M9 20h10"></path></svg>
+        <span class="nx-pc-id">PC 02</span>
+        <span class="nx-pc-role">CAD files</span>
+      </button>
+      <div class="nx-pc" data-pc="3">
+        <svg class="nx-mon" viewBox="0 0 28 22" aria-hidden="true" focusable="false"><rect x="2" y="2" width="24" height="14" rx="2"></rect><path d="M14 16v4M9 20h10"></path></svg>
+        <span class="nx-pc-id">PC 03</span>
+        <span class="nx-pc-role">Idle</span>
+      </div>
+      <div class="nx-pc" data-pc="4">
+        <svg class="nx-mon" viewBox="0 0 28 22" aria-hidden="true" focusable="false"><rect x="2" y="2" width="24" height="14" rx="2"></rect><path d="M14 16v4M9 20h10"></path></svg>
+        <span class="nx-pc-id">PC 04</span>
+        <span class="nx-pc-role">Idle</span>
+      </div>
+      <button type="button" class="nx-pc nx-pc-route" data-pc="5" data-step="1" aria-pressed="false" aria-label="PC 05 Blender, inspect Clean up shading step">
+        <svg class="nx-mon" viewBox="0 0 28 22" aria-hidden="true" focusable="false"><rect x="2" y="2" width="24" height="14" rx="2"></rect><path d="M14 16v4M9 20h10"></path></svg>
+        <span class="nx-pc-id">PC 05</span>
+        <span class="nx-pc-role">Blender</span>
+      </button>
+      <div class="nx-pc" data-pc="6">
+        <svg class="nx-mon" viewBox="0 0 28 22" aria-hidden="true" focusable="false"><rect x="2" y="2" width="24" height="14" rx="2"></rect><path d="M14 16v4M9 20h10"></path></svg>
+        <span class="nx-pc-id">PC 06</span>
+        <span class="nx-pc-role">Idle</span>
+      </div>
+      <button type="button" class="nx-pc nx-pc-route" data-pc="7" data-step="2" aria-pressed="false" aria-label="PC 07 My folder, inspect Save to folder step">
+        <svg class="nx-mon" viewBox="0 0 28 22" aria-hidden="true" focusable="false"><rect x="2" y="2" width="24" height="14" rx="2"></rect><path d="M14 16v4M9 20h10"></path></svg>
+        <span class="nx-pc-id">PC 07</span>
+        <span class="nx-pc-role">My folder</span>
+      </button>
+      <div class="nx-pc" data-pc="8">
+        <svg class="nx-mon" viewBox="0 0 28 22" aria-hidden="true" focusable="false"><rect x="2" y="2" width="24" height="14" rx="2"></rect><path d="M14 16v4M9 20h10"></path></svg>
+        <span class="nx-pc-id">PC 08</span>
+        <span class="nx-pc-role">Idle</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="nx-status-row">
+    <span class="nx-status-dot" aria-hidden="true"></span>
+    <span class="nx-status-text" data-nx-status aria-live="off">Claude routed through Studiohand to PC 02 &mdash; collecting CAD files.</span>
+    <span class="nx-stage-label" data-nx-stage-label>Stage 1 / 3</span>
+  </div>
+</div>
+
+
+</section>
+<section class="sh-section sh-workflow-grid">
+ <button
+        type="button"
+        class="sh-workflow-media"
+        data-lightbox-index="3"
+        aria-label="Expand example workflow artwork"
+      >
+        <img loading="lazy" decoding="async"
+          class="sh-workflow-img"
+          src="assets/studiohand-cubes.webp"
+          alt="Example workflow artwork showing stylized cubes moving from a 3D scene to finished outputs" width="1254" height="1254"
+         
+         
+        />
+      </button>
+ <div class="render-demo">
+  <p class="sh-eyebrow">03 / Workflow 02 of 02</p>
+  <h2 class="sh-heading">Overnight<br>render queue.</h2>
+  <blockquote>“Render these shots tonight. If there’s time left, start the next batch.”</blockquote>
+  <p class="sh-copy">I set the order before leaving for the day. Try changing whether there’s time for the second batch.</p>
+  <div id="nx-render" class="nx-ren" role="region" aria-label="Studiohand render priority queue simulation">
+  <div class="nx-ren-top">
+    <span class="nx-kicker">Priority queue</span>
+    <span class="nx-sim-pill">Simulation</span>
+  </div>
+
+  <div class="nx-cond" role="radiogroup" aria-label="Window condition">
+    <button type="button" class="nx-cond-btn" role="radio" data-nx-cond="available" aria-checked="true">Time available</button>
+    <button type="button" class="nx-cond-btn" role="radio" data-nx-cond="none" aria-checked="false">No time left</button>
+  </div>
+
+  <div class="nx-jobs">
+    <div class="nx-job" data-nx-job="1">
+      <div class="nx-job-head">
+        <span class="nx-job-title"><span class="nx-job-prio">01</span>Primary render</span>
+        <span class="nx-job-meta"><span class="nx-badge" data-nx-badge>Ready</span> <span class="nx-pct" data-nx-pct>0%</span></span>
+      </div>
+      <div class="nx-bar" role="progressbar" aria-label="Primary render progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+        <span class="nx-bar-fill"></span>
+      </div>
+    </div>
+
+    <div class="nx-job" data-nx-job="2">
+      <div class="nx-job-head">
+        <span class="nx-job-title"><span class="nx-job-prio">02</span>Second batch</span>
+        <span class="nx-job-meta"><span class="nx-badge" data-nx-badge>Conditional</span> <span class="nx-pct" data-nx-pct>0%</span></span>
+      </div>
+      <div class="nx-bar" role="progressbar" aria-label="Second batch progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+        <span class="nx-bar-fill"></span>
+      </div>
+    </div>
+  </div>
+
+  <div class="nx-ren-foot">
+    <div class="nx-controls" role="group" aria-label="Queue controls">
+      <button type="button" class="nx-btn nx-btn-gold" data-nx-action="play">Play</button>
+      <button type="button" class="nx-btn nx-btn-ghost" data-nx-action="pause">Pause</button>
+      <button type="button" class="nx-btn nx-btn-ghost" data-nx-action="restart">Restart</button>
+    </div>
+    <p class="nx-ren-status" data-nx-rstatus aria-live="polite">Ready. Both jobs queued because time is available.</p>
+  </div>
+</div>
+
+ </div>
+</section>
+<section class="sh-section">
+ <div class="sh-split">
+  <div><p class="sh-eyebrow">04 / Studiohand for Windows</p><h2 class="sh-heading">From team tool<br>to desktop app.</h2></div>
+  <div><p class="sh-copy">The Windows app puts those controls in one place. Choose the programs an agent can run, set folder access and pause it whenever you need to.</p></div>
+</div>
+ <button
+      type="button"
+      class="sh-stage"
+      data-lightbox-index="1"
+      aria-label="Studiohand for Windows / 13 programs configured Expand interface"
+    >
+      <span class="sh-stage-frame">
+        <img loading="lazy" decoding="async"
+          class="sh-stage-img"
+          src="assets/studiohand-ui.png"
+          alt="Studiohand for Windows interface showing 13 configured programs and five connected agent entries" width="1200" height="1076"
+         
+         
+        />
+      </span>
+      <span class="sh-stage-bar">
+        <span class="sh-stage-meta">Studiohand for Windows / 13 programs configured</span>
+        <span class="sh-stage-expand">
+          <span>Expand interface</span>
+          <svg class="sh-expand-icon" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false">
+            <path d="M9.5 2H14v4.5M14 2L9.2 6.8M6.5 14H2V9.5M2 14l4.8-4.8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" />
+          </svg>
+        </span>
+      </span>
+    </button><button class="sh-pill sh-pill--outline sh-list" type="button" data-lightbox-index="2">View all 13 programs ↗</button>
+</section>
+<section class="sh-section">
+ <div class="sh-split">
+  <div><p class="sh-eyebrow">05 / Open source</p><h2 class="sh-heading">Bring your tools.</h2></div>
+  <div><p class="sh-copy">My setup includes Blender, DaVinci Resolve, Substance Painter and FreeCAD. You can add any program with a command-line interface.</p><div class="sh-actions">
+          <a
+            class="sh-pill sh-pill--solid"
+            href="https://github.com/Dolesh-avkalan/studiohand"
+            target="_blank"
+            rel="noopener noreferrer"
+          >View on GitHub</a>
+          <a
+            class="sh-pill sh-pill--outline"
+            href="https://github.com/Dolesh-avkalan/studiohand/releases/latest"
+            target="_blank"
+            rel="noopener noreferrer"
+          >Download for Windows</a>
+        </div></div>
+</div>
+ <p class="sh-credit">AI-generated concept artwork · Requests paraphrased from production · Interactive simulations</p>
+</section>
+</div>
+</div><section class="next-project container" aria-labelledby="nextProjectHeading">
+      <a class="next-project-link" href="parachute.html">
+        <img loading="lazy" decoding="async"
+          class="next-project-bg"
+          src="assets/bottle.webp"
+          alt="" width="1680" height="946"
+         
+        >
+        <span class="next-project-scrim" aria-hidden="true"></span>
+        <span class="next-project-inner">
+          <span class="next-eyebrow">Next project</span>
+          <span class="next-title-row">
+            <span class="next-title" id="nextProjectHeading">Parachute</span>
+            <span class="next-arrow" aria-hidden="true">&rarr;</span>
+          </span>
+        </span>
+      </a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-brand">
+        <span class="footer-name">Dolesh Sao</span>
+        <span class="footer-sep" aria-hidden="true">/</span>
+        <span class="footer-role">Technical Art + Product animation</span>
+      </p>
+      <ul class="footer-links">
+        <li><a href="index.html#work">All work</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+        <li><a href="#top">Back to top <span aria-hidden="true">&uarr;</span></a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <div
+    class="lightbox"
+    id="lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightboxTitle"
+    aria-describedby="lightboxCaption"
+    hidden
+  >
+    <div class="lightbox-backdrop" data-lightbox-close></div>
+
+    <div class="lightbox-chrome">
+      <header class="lightbox-topbar">
+        <div class="lightbox-meta">
+          <span class="lightbox-counter" id="lightboxCounter" aria-live="polite">1 / 4</span>
+          <span class="lightbox-title" id="lightboxTitle">Studiohand</span>
+        </div>
+
+        <div class="lightbox-tools">
+          <div class="zoom-controls" role="group" aria-label="Zoom controls">
+            <button type="button" class="lb-btn lb-icon-btn" id="zoomOutBtn" aria-label="Zoom out">
+              <span aria-hidden="true">&minus;</span>
+            </button>
+            <button type="button" class="lb-btn lb-zoom-readout" id="zoomResetBtn" aria-label="Reset zoom to fit">
+              100%
+            </button>
+            <button type="button" class="lb-btn lb-icon-btn" id="zoomInBtn" aria-label="Zoom in">
+              <span aria-hidden="true">+</span>
+            </button>
+          </div>
+          <button type="button" class="lb-btn lb-close-btn" id="lightboxCloseBtn" aria-label="Close fullscreen view">
+            <span aria-hidden="true">&times;</span>
+            <span class="lb-close-label">Close</span>
+          </button>
+        </div>
+      </header>
+
+      <div class="lightbox-stage">
+        <button
+          type="button"
+          class="lb-nav-btn lb-prev-btn"
+          id="lightboxPrevBtn"
+          aria-label="Previous image"
+        >
+          <span aria-hidden="true">&larr;</span>
+        </button>
+
+        <div class="lightbox-viewport" id="lightboxViewport">
+          <img loading="lazy" decoding="async"
+            id="lightboxImage"
+            class="lightbox-img"
+            src="assets/studiohand.webp"
+            alt=""
+            draggable="false" width="1774" height="887"
+          >
+        </div>
+
+        <button
+          type="button"
+          class="lb-nav-btn lb-next-btn"
+          id="lightboxNextBtn"
+          aria-label="Next image"
+        >
+          <span aria-hidden="true">&rarr;</span>
+        </button>
+      </div>
+
+      <footer class="lightbox-bottombar">
+        <p class="lightbox-caption" id="lightboxCaption"></p>
+        <p class="lightbox-hint">Scroll, pinch, or double-click to zoom &middot; Drag to pan &middot; Arrow keys navigate &middot; Esc close</p>
+      </footer>
+    </div>
+  </div>
+</body>
+</html>
+
+

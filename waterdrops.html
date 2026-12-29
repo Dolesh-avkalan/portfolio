@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="WaterDrops GN — a single procedural Geometry Nodes condensation modifier in Blender by Dolesh Sao.">
+  <meta name="theme-color" content="#070605">
+  <title>WaterDrops GN — Dolesh Sao</title>
+  <link rel="stylesheet" href="waterdrops.css">
+  <script src="waterdrops.js" defer></script>
+  <!-- seo:start -->
+  <link rel="canonical" href="https://portfolio.dolesh.store/waterdrops.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Dolesh Sao">
+  <meta property="og:url" content="https://portfolio.dolesh.store/waterdrops.html">
+  <meta property="og:title" content="WaterDrops GN — Dolesh Sao">
+  <meta property="og:description" content="WaterDrops GN — a single procedural Geometry Nodes condensation modifier in Blender by Dolesh Sao.">
+  <meta property="og:image" content="https://portfolio.dolesh.store/assets/share-waterdrops.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="WaterDrops GN — Dolesh Sao">
+  <meta name="twitter:description" content="WaterDrops GN — a single procedural Geometry Nodes condensation modifier in Blender by Dolesh Sao.">
+  <meta name="twitter:image" content="https://portfolio.dolesh.store/assets/share-waterdrops.jpg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CreativeWork",
+    "name": "WaterDrops GN — Dolesh Sao",
+    "description": "WaterDrops GN — a single procedural Geometry Nodes condensation modifier in Blender by Dolesh Sao.",
+    "url": "https://portfolio.dolesh.store/waterdrops.html",
+    "image": "https://portfolio.dolesh.store/assets/share-waterdrops.jpg",
+    "author": {
+      "@type": "Person",
+      "@id": "https://portfolio.dolesh.store/#person",
+      "name": "Dolesh Sao",
+      "jobTitle": "3D & Technical Artist",
+      "url": "https://portfolio.dolesh.store/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Mumbai",
+        "addressCountry": "India"
+      }
+    }
+  }
+  </script>
+  <!-- seo:end -->
+<style>:where(img[width][height]){height:auto}</style>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="site-nav container" aria-label="Primary">
+      <a class="brand-link" href="index.html">Dolesh Sao</a>
+      <ul class="nav-links">
+        <li><a href="index.html#work">Work</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#contact">Contact <span aria-hidden="true" style="color:var(--gold)">↗</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero container"  aria-labelledby="heroTitle">
+      <div class="hero-meta">
+        <a class="back-link" href="index.html#work">
+          <span aria-hidden="true">&larr;</span>
+          <span>All work</span>
+        </a>
+        <p class="hero-role">Technical art &nbsp; / &nbsp; Product animation</p>
+      </div>
+
+      <h1 class="hero-title" id="heroTitle">WaterDrops GN</h1>
+
+      <div class="hero-media" id="heroMedia">
+        <div class="hero-player-bar" id="heroPlayerBar" hidden>
+          <span class="hero-playing-label">
+            <span class="playing-dot" aria-hidden="true"></span>
+            Now playing &middot; 0:10 loop
+          </span>
+          <button
+            type="button"
+            class="hero-return-btn"
+            id="heroReturnBtn"
+            aria-label="Return to poster frame"
+          >
+            <span aria-hidden="true">&larr;</span>
+            <span>Return to poster</span>
+          </button>
+        </div>
+
+        <div class="hero-poster" id="heroPoster">
+          <img
+            class="hero-poster-img"
+            src="assets/f_0001.webp"
+            alt="Water droplets on a red can against a blue background"
+            width="1440"
+            height="1800"
+            fetchpriority="high"
+          >
+          <div class="hero-scrim" aria-hidden="true"></div>
+          <button
+            type="button"
+            class="hero-play-btn"
+            id="heroPlayBtn"
+            aria-controls="heroVideo"
+            aria-label="Play film 0:10 — WaterDrops GN"
+          >
+            <span class="play-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" focusable="false">
+                <path d="M7 4.75v14.5L19 12 7 4.75z"></path>
+              </svg>
+            </span>
+            <span class="play-label">Play film</span>
+            <span class="play-duration">0:10</span>
+          </button>
+        </div>
+
+        <div class="hero-video-stage" id="heroVideoStage" hidden>
+          <video
+            id="heroVideo"
+            class="hero-video"
+            src="assets/can.mp4"
+            poster="assets/f_0001.webp"
+            controls
+            playsinline
+            loop
+            preload="none"
+            aria-label="WaterDrops GN procedural condensation animation, 10 second seamless loop"
+          >
+            Your browser does not support HTML5 video playback.
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container overview-section" id="overview" aria-labelledby="overviewHeading">
+      <div class="overview-grid"><div>
+      <div class="section-eyebrow">
+        <span class="section-num">01</span>
+        <span class="section-kicker">The project</span>
+      </div>
+
+      <h2 class="section-title" id="overviewHeading">Procedural condensation.</h2></div>
+      <div><p class="lead-copy">
+          I built a single Geometry Nodes modifier in Blender to cover a surface with water, from tiny beads of condensation to heavy drops that slide, leave trails and fall away.
+        </p>
+
+      <dl class="stats-grid">
+        <div class="stat-item">
+          <dt class="stat-label">Modifier</dt>
+          <dd class="stat-value">01</dd>
+        </div>
+        <div class="stat-item">
+          <dt class="stat-label">Stages</dt>
+          <dd class="stat-value">10</dd>
+        </div>
+        <div class="stat-item">
+          <dt class="stat-label">Frames per loop</dt>
+          <dd class="stat-value">300</dd>
+        </div>
+      </dl></div></div>
+    </section>
+
+    <section class="section container frames-section" id="frames" aria-labelledby="framesHeading">
+      <div class="section-eyebrow">
+        <span class="section-num">02</span>
+        <span class="section-kicker">Selected frames</span>
+      </div>
+      <h2 class="sr-only" id="framesHeading">Selected frames</h2>
+
+      <div class="frames-grid">
+        <figure class="frame-card">
+          <button
+            type="button"
+            class="media-trigger frame-trigger"
+            data-lightbox-index="0"
+            aria-label="Expand Frame 0001 fullscreen"
+          >
+            <img loading="lazy" decoding="async"
+              class="frame-img"
+              src="assets/f_0001.webp"
+              alt="Frame 0001: Fine procedural condensation beads forming evenly across the chilled can surface" width="2160" height="3840"
+             
+            >
+            <span class="media-badge" aria-hidden="true">Expand</span>
+          </button>
+        </figure>
+
+        <figure class="frame-card">
+          <button
+            type="button"
+            class="media-trigger frame-trigger"
+            data-lightbox-index="1"
+            aria-label="Expand Frame 0170 fullscreen"
+          >
+            <img loading="lazy" decoding="async"
+              class="frame-img"
+              src="assets/f_0170.webp"
+              alt="Frame 0170 showing the red can rotating between ice cubes and fruit" width="2160" height="3840"
+             
+            >
+            <span class="media-badge" aria-hidden="true">Expand</span>
+          </button>
+        </figure>
+
+        <figure class="frame-card">
+          <button
+            type="button"
+            class="media-trigger frame-trigger"
+            data-lightbox-index="2"
+            aria-label="Expand Frame 0230 fullscreen"
+          >
+            <img loading="lazy" decoding="async"
+              class="frame-img"
+              src="assets/f_0230.webp"
+              alt="Frame 0230: Heavy sliding drops carving tapered wet trails across the surface" width="2160" height="3840"
+             
+            >
+            <span class="media-badge" aria-hidden="true">Expand</span>
+          </button>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section container macro-section" id="macro" aria-labelledby="macroHeading">
+      
+
+      <div class="macro-grid">
+        <figure class="macro-figure">
+          <button
+            type="button"
+            class="media-trigger macro-trigger"
+            data-lightbox-index="3"
+            aria-label="Inspect 395 percent macro crop of Frame 0001 fullscreen"
+          >
+            <span class="macro-viewport">
+              <img loading="lazy" decoding="async"
+                class="macro-img"
+                src="assets/f_0001.webp"
+                alt="395 percent zoomed macro crop of Frame 0001 revealing individual refractive water droplets seated on the surface" width="2160" height="3840"
+               
+              >
+            </span>
+            <span class="media-badge" aria-hidden="true">Inspect</span>
+          </button>
+        </figure>
+
+        <div class="macro-copy">
+<div class="section-eyebrow">
+        <span class="section-num">03</span>
+        <span class="section-kicker">Up close</span>
+      </div>
+          <h2 class="section-title" id="macroHeading">Every drop is geometry.</h2>
+          <p class="body-copy">Look at the lettering through a drop. The water bends the light, so the label behind it shifts and stretches as the can turns.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container nodes-section" id="nodes" aria-labelledby="nodesHeading">
+      
+
+      <div class="nodes-grid">
+        <div class="nodes-copy">
+<div class="section-eyebrow">
+        <span class="section-num">04</span>
+        <span class="section-kicker">Geometry Nodes</span>
+      </div>
+          <h2 class="section-title" id="nodesHeading">Inside the modifier.</h2>
+          <p class="body-copy">Each moving drop sticks for a moment, then slides along a trail. The trail tapers as the drop moves down the can.</p>
+          <p class="body-copy">Near the camera, I fuse the drops into a mesh. Farther away, I switch to lighter instances to keep the scene manageable.</p>
+        </div>
+
+        <figure class="graph-figure">
+          <button
+            type="button"
+            class="media-trigger graph-trigger"
+            data-lightbox-index="4"
+            aria-label="Zoom graph — WaterDrops GN"
+          >
+            <span class="graph-surface">
+              <img loading="lazy" decoding="async"
+                class="graph-img"
+                src="assets/graph.svg"
+                alt="Simplified map of the ten stages in my Geometry Nodes modifier" width="9000" height="7490"
+               
+              >
+            </span>
+            <span class="media-badge" aria-hidden="true">Zoom graph</span>
+          </button>
+        </figure>
+      </div>
+    </section>
+
+    <section class="next-project container" aria-labelledby="nextProjectHeading">
+      <a class="next-project-link" href="car-chase.html">
+        <img loading="lazy" decoding="async"
+          class="next-project-bg"
+          src="assets/car.webp"
+          alt="" width="1080" height="1920"
+         
+        >
+        <span class="next-project-scrim" aria-hidden="true"></span>
+        <span class="next-project-inner">
+          <span class="next-eyebrow">Next project</span>
+          <span class="next-title-row">
+            <span class="next-title" id="nextProjectHeading">Car Chase</span>
+            <span class="next-arrow" aria-hidden="true">&rarr;</span>
+          </span>
+        </span>
+      </a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-brand">
+        <span class="footer-name">Dolesh Sao</span>
+        <span class="footer-sep" aria-hidden="true">/</span>
+        <span class="footer-role">Technical Art + Product animation</span>
+      </p>
+      <ul class="footer-links">
+        <li><a href="index.html#work">All work</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+        <li><a href="#top">Back to top <span aria-hidden="true">&uarr;</span></a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <div
+    class="lightbox"
+    id="lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightboxTitle"
+    aria-describedby="lightboxCaption"
+    hidden
+  >
+    <div class="lightbox-backdrop" data-lightbox-close></div>
+
+    <div class="lightbox-chrome">
+      <header class="lightbox-topbar">
+        <div class="lightbox-meta">
+          <span class="lightbox-counter" id="lightboxCounter" aria-live="polite">1 / 5</span>
+          <span class="lightbox-title" id="lightboxTitle">Frame 0001</span>
+        </div>
+
+        <div class="lightbox-tools">
+          <div class="zoom-controls" role="group" aria-label="Zoom controls">
+            <button type="button" class="lb-btn lb-icon-btn" id="zoomOutBtn" aria-label="Zoom out">
+              <span aria-hidden="true">&minus;</span>
+            </button>
+            <button type="button" class="lb-btn lb-zoom-readout" id="zoomResetBtn" aria-label="Reset zoom to fit">
+              100%
+            </button>
+            <button type="button" class="lb-btn lb-icon-btn" id="zoomInBtn" aria-label="Zoom in">
+              <span aria-hidden="true">+</span>
+            </button>
+          </div>
+          <button type="button" class="lb-btn lb-close-btn" id="lightboxCloseBtn" aria-label="Close fullscreen view">
+            <span aria-hidden="true">&times;</span>
+            <span class="lb-close-label">Close</span>
+          </button>
+        </div>
+      </header>
+
+      <div class="lightbox-stage">
+        <button
+          type="button"
+          class="lb-nav-btn lb-prev-btn"
+          id="lightboxPrevBtn"
+          aria-label="Previous image"
+        >
+          <span aria-hidden="true">&larr;</span>
+        </button>
+
+        <div class="lightbox-viewport" id="lightboxViewport">
+          <img loading="lazy" decoding="async"
+            id="lightboxImage"
+            class="lightbox-img"
+            src="assets/f_0001.webp"
+            alt=""
+            draggable="false" width="2160" height="3840"
+          >
+        </div>
+
+        <button
+          type="button"
+          class="lb-nav-btn lb-next-btn"
+          id="lightboxNextBtn"
+          aria-label="Next image"
+        >
+          <span aria-hidden="true">&rarr;</span>
+        </button>
+      </div>
+
+      <footer class="lightbox-bottombar">
+        <p class="lightbox-caption" id="lightboxCaption"></p>
+        <p class="lightbox-hint">Scroll, pinch, or double-click to zoom &middot; Drag to pan &middot; Arrow keys navigate &middot; Esc close</p>
+      </footer>
+    </div>
+  </div>
+</body>
+</html>
