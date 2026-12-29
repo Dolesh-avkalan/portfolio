@@ -116,7 +116,7 @@
 @media(max-width:799px){.hero__bar{display:flex;align-items:start;flex-direction:column}.hero__subtitle{font-size:17px;line-height:1.42}.availability{font-size:13px}.btn--reel{font-size:14px;padding:12px 17px}.caption{font-size:15px}.stack{font-size:15px}.project-card--wide .project-card__media{aspect-ratio:1.6!important}.profile__copy{order:-1!important}}
 .resume-link{border:0;background:none;font-size:13px;font-weight:700;color:var(--ivory-dim);cursor:pointer}
 .resume-link:hover{color:var(--gold)}
-.contact__links .resume-menu__dropdown{left:auto;right:0;text-align:left;bottom:100%;top:auto}
+
 [data-project-id=car-chase] .project-card__media :is(img,video){object-position:50% 72%}
 [data-project-id=waterdrops] .project-card__media :is(img,video){object-position:50% 52%}
 [data-project-id=parachute] .project-card__media{aspect-ratio:1/.88}

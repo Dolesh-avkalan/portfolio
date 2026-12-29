@@ -719,42 +719,6 @@
   }
 
   /* -------------------------------------------
-     Resume Dropdown Menu
-     ------------------------------------------- */
-  function initResumeMenu() {
-    document.querySelectorAll('[data-resume-menu]').forEach(menu => {
-      const trigger = menu.querySelector('button');
-      const dropdown = menu.querySelector('.resume-menu__dropdown');
-      const items = Array.from(dropdown.querySelectorAll('a'));
-      function setOpen(open) {
-        trigger.setAttribute('aria-expanded', String(open));
-        dropdown.hidden = !open;
-        if (open) items[0].focus({preventScroll:true});
-      }
-      trigger.addEventListener('click', () => setOpen(dropdown.hidden));
-      document.addEventListener('click', e => {
-        if (!menu.contains(e.target)) setOpen(false);
-      });
-      menu.addEventListener('focusout', e => {
-        if (!menu.contains(e.relatedTarget)) setOpen(false);
-      });
-      function closeMenu() {
-        setOpen(false);
-        trigger.focus({preventScroll:true});
-      }
-      dropdown.addEventListener('click', closeMenu);
-      dropdown.addEventListener('keydown', e => {
-        if (e.key === 'Escape') closeMenu();
-        if (['ArrowUp','ArrowDown'].includes(e.key)) {
-          e.preventDefault();
-          const next = items.indexOf(document.activeElement) + (e.key === 'ArrowDown' ? 1 : -1);
-          items[(next + items.length) % items.length].focus();
-        }
-      });
-    });
-  }
-
-  /* -------------------------------------------
      Copy Email & Back to Top
      ------------------------------------------- */
   function copyTextFallback(text) {
@@ -851,7 +815,7 @@
     initLightboxControls();
     initProjectCardsAndFilters();
     initExpertiseRows();
-    initResumeMenu();
+
     initContactUtilities();
     initGlobalModalEvents();
     if (location.hash === "#parachute") location.replace("parachute.html");
